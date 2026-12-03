@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: ReferenceImageLibrary
+  m_EditorClassIdentifier: Unity.XR.ARSubsystems::UnityEngine.XR.ARSubsystems.XRReferenceImageLibrary
+  m_GuidLow: 5653400361951750428
+  m_GuidHigh: 18245762334333302149
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 4911111116861433460
+      m_GuidHigh: 10668796509352798876
+    m_SerializedTextureGuid:
+      m_GuidLow: 11188346189353461609
+      m_GuidHigh: 9312682641094121274
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: Esfera
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5102913572172967906
+      m_GuidHigh: 11787165478370858645
+    m_SerializedTextureGuid:
+      m_GuidLow: 11665501823620711055
+      m_GuidHigh: 13472717896142398394
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: Cubo
+    m_Texture: {fileID: 0}
